@@ -1,0 +1,13 @@
+{"id": 1796504731905707173, "type": "link", "target": ["cdist", "clab1"], "start_time": 1796504731.9057078, "event": "start", "timestamp": 1796504731.9057107}
+{"id": 1796504731905707173, "type": "link", "target": ["cdist", "clab1"], "start_time": 1796504731.9057078, "event": "end", "timestamp": 1796505752.2724528}
+{"id": 1796552306109399449, "type": "burst", "target": ["c1pc1", "c1pc2"], "start_time": 1796552306.109401, "event": "start", "timestamp": 1796552306.1094058}
+{"id": 1796552306109399449, "type": "burst", "target": ["c1pc1", "c1pc2"], "start_time": 1796552306.109401, "event": "end", "timestamp": 1796552316.098474}
+{"id": 1796552349039934770, "type": "delay", "target": ["c1pc2", "2000"], "start_time": 1796552349.0399356, "event": "start", "timestamp": 1796552349.0399377}
+{"id": 1796552349039934770, "type": "delay", "target": ["c1pc2", "2000"], "start_time": 1796552349.0399356, "event": "end", "timestamp": 1796552456.2793932}
+{"id": 1796562860782773096, "type": "host", "target": ["s1pc1"], "start_time": 1796562860.7827737, "event": "start", "timestamp": 1796562860.782776}
+{"id": 1796562860782773096, "type": "host", "target": ["s1pc1"], "start_time": 1796562860.7827737, "event": "end", "timestamp": 1796562898.838771}
+{"id": 1796562909105637836, "type": "host", "target": ["s1pc2"], "start_time": 1796562909.1056387, "event": "start", "timestamp": 1796562909.1056404}
+{"id": 1796562909105637836, "type": "host", "target": ["s1pc2"], "start_time": 1796562909.1056387, "event": "end", "timestamp": 1796562914.9465892}
+{"id": 1796562948938004537, "type": "switch", "target": ["clab3"], "start_time": 1796562948.938005, "event": "start", "timestamp": 1796562948.9380069}
+{"id": 1796562948938004537, "type": "switch", "target": ["clab3"], "start_time": 1796562948.938005, "event": "end", "timestamp": 1796562963.7213027}
+{"id": 1796571312044840266, "type": "switch", "target": ["clab1"], "start_time": 1796571312.0448415, "event": "start", "timestamp": 1796571312.044846}

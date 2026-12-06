@@ -1,0 +1,56 @@
+{
+    "name": "Dynamic SDN Campus",
+
+    "controller": {
+        "ip": "127.0.0.1",
+        "port": 6653
+    },
+
+    "server": {
+        "name": "server",
+        "ip": "10.3.0.10/24",
+        "gateway": "10.3.0.1",
+        "vlan": 300
+    },
+
+    "blocks": [
+        {
+            "name": "C Block",
+            "prefix": "c",
+            "distribution": "cdist",
+            "network_prefix": "10.1",
+            "vlan_base": 100,
+            "labs": {
+                "clab1": ["c1pc1", "c1pc2"],
+                "clab2": ["c2pc1", "c2pc2"],
+                "clab3": ["c3pc1", "c3pc2"],
+                "clab4": ["c4pc1", "c4pc2"],
+                "clab5": ["c5pc1", "c5pc2"]
+            }
+        },
+        {
+            "name": "S Block",
+            "prefix": "s",
+            "distribution": "sdist",
+            "network_prefix": "10.2",
+            "vlan_base": 200,
+            "labs": {
+                "slab1": ["s1pc1", "s1pc2"],
+                "slab2": ["s2pc1", "s2pc2"],
+                "slab3": ["s3pc1", "s3pc2"],
+                "slab4": ["s4pc1", "s4pc2"],
+                "slab5": ["s5pc1", "s5pc2"],
+                "slab6": ["s6pc1", "s6pc2"],
+                "slab7": ["s7pc1", "s7pc2"]
+            }
+        }
+    ],
+
+    "links": {
+        "core_to_distribution": 1000,
+        "distribution_to_access": 1000,
+        "access_to_pc": 100,
+        "server_to_core": 1000,
+        "delay": "1ms"
+    }
+}

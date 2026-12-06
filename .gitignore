@@ -1,0 +1,60 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Frontend dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+
+# Generated telemetry and anomaly data
+data/*.jsonl
+data/*.csv
+data/*.pcap
+data/*.pcapng
+
+# Runtime files
+*.pid
+*.sock
+*.tmp
+*.lease
+*.leases
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

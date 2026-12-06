@@ -1,0 +1,1459 @@
+{
+  "nodes": [
+    {
+      "id": "core",
+      "role": "core",
+      "name": "core",
+      "dpid": "0000000000000001",
+      "vlan": null,
+      "subnet": null,
+      "status": "up"
+    },
+    {
+      "id": "cdist",
+      "role": "distribution",
+      "name": "cdist",
+      "dpid": "0000000000000002",
+      "vlan": null,
+      "subnet": null,
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "clab1",
+      "role": "access",
+      "name": "Artifical Intelligence Lab",
+      "dpid": "0000000000000003",
+      "vlan": 101,
+      "subnet": "10.1.1.0/24",
+      "status": "down",
+      "controller_connected": true
+    },
+    {
+      "id": "clab2",
+      "role": "access",
+      "name": "clab2",
+      "dpid": "0000000000000004",
+      "vlan": 102,
+      "subnet": "10.1.2.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "clab3",
+      "role": "access",
+      "name": "clab3",
+      "dpid": "0000000000000005",
+      "vlan": 103,
+      "subnet": "10.1.3.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "clab4",
+      "role": "access",
+      "name": "clab4",
+      "dpid": "0000000000000006",
+      "vlan": 104,
+      "subnet": "10.1.4.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "clab5",
+      "role": "access",
+      "name": "clab5",
+      "dpid": "0000000000000007",
+      "vlan": 105,
+      "subnet": "10.1.5.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "sdist",
+      "role": "distribution",
+      "name": "sdist",
+      "dpid": "0000000000000008",
+      "vlan": null,
+      "subnet": null,
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab1",
+      "role": "access",
+      "name": "slab1",
+      "dpid": "0000000000000009",
+      "vlan": 201,
+      "subnet": "10.2.1.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab2",
+      "role": "access",
+      "name": "slab2",
+      "dpid": "000000000000000a",
+      "vlan": 202,
+      "subnet": "10.2.2.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab3",
+      "role": "access",
+      "name": "slab3",
+      "dpid": "000000000000000b",
+      "vlan": 203,
+      "subnet": "10.2.3.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab4",
+      "role": "access",
+      "name": "slab4",
+      "dpid": "000000000000000c",
+      "vlan": 204,
+      "subnet": "10.2.4.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab5",
+      "role": "access",
+      "name": "slab5",
+      "dpid": "000000000000000d",
+      "vlan": 205,
+      "subnet": "10.2.5.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab6",
+      "role": "access",
+      "name": "slab6",
+      "dpid": "000000000000000e",
+      "vlan": 206,
+      "subnet": "10.2.6.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "slab7",
+      "role": "access",
+      "name": "slab7",
+      "dpid": "000000000000000f",
+      "vlan": 207,
+      "subnet": "10.2.7.0/24",
+      "status": "up",
+      "controller_connected": true
+    },
+    {
+      "id": "server",
+      "name": "server",
+      "role": "server",
+      "ip": "10.3.0.10",
+      "mac": "02:87:99:05:e7:2b",
+      "vlan": 300,
+      "subnet": "10.3.0.0/24",
+      "gateway": "10.3.0.1",
+      "block": null,
+      "lab": "Server Network",
+      "status": "up"
+    },
+    {
+      "id": "gw",
+      "name": "gw",
+      "role": "gateway",
+      "ip": null,
+      "mac": "02:3a:10:be:d7:d7",
+      "vlan": null,
+      "subnet": null,
+      "gateway": null,
+      "block": null,
+      "lab": null,
+      "status": "up"
+    },
+    {
+      "id": "c1pc1",
+      "name": "c1pc1",
+      "role": "host",
+      "ip": "10.1.1.239",
+      "mac": "02:58:4f:15:33:2f",
+      "vlan": 101,
+      "subnet": "10.1.1.0/24",
+      "gateway": "10.1.1.1",
+      "block": "C",
+      "lab": "Artifical Intelligence Lab",
+      "status": "down"
+    },
+    {
+      "id": "c1pc2",
+      "name": "c1pc2",
+      "role": "host",
+      "ip": "10.1.1.204",
+      "mac": "02:0f:22:d1:2d:00",
+      "vlan": 101,
+      "subnet": "10.1.1.0/24",
+      "gateway": "10.1.1.1",
+      "block": "C",
+      "lab": "Artifical Intelligence Lab",
+      "status": "down"
+    },
+    {
+      "id": "c2pc1",
+      "name": "c2pc1",
+      "role": "host",
+      "ip": "10.1.2.117",
+      "mac": "02:ca:65:93:64:69",
+      "vlan": 102,
+      "subnet": "10.1.2.0/24",
+      "gateway": "10.1.2.1",
+      "block": "C",
+      "lab": "clab2",
+      "status": "up"
+    },
+    {
+      "id": "c2pc2",
+      "name": "c2pc2",
+      "role": "host",
+      "ip": "10.1.2.98",
+      "mac": "02:d9:1e:17:51:c5",
+      "vlan": 102,
+      "subnet": "10.1.2.0/24",
+      "gateway": "10.1.2.1",
+      "block": "C",
+      "lab": "clab2",
+      "status": "up"
+    },
+    {
+      "id": "c3pc1",
+      "name": "c3pc1",
+      "role": "host",
+      "ip": "10.1.3.216",
+      "mac": "02:82:cd:05:1a:69",
+      "vlan": 103,
+      "subnet": "10.1.3.0/24",
+      "gateway": "10.1.3.1",
+      "block": "C",
+      "lab": "clab3",
+      "status": "up"
+    },
+    {
+      "id": "c3pc2",
+      "name": "c3pc2",
+      "role": "host",
+      "ip": "10.1.3.202",
+      "mac": "02:53:24:d9:c2:5d",
+      "vlan": 103,
+      "subnet": "10.1.3.0/24",
+      "gateway": "10.1.3.1",
+      "block": "C",
+      "lab": "clab3",
+      "status": "up"
+    },
+    {
+      "id": "c4pc1",
+      "name": "c4pc1",
+      "role": "host",
+      "ip": "10.1.4.158",
+      "mac": "02:fe:a7:79:07:70",
+      "vlan": 104,
+      "subnet": "10.1.4.0/24",
+      "gateway": "10.1.4.1",
+      "block": "C",
+      "lab": "clab4",
+      "status": "up"
+    },
+    {
+      "id": "c4pc2",
+      "name": "c4pc2",
+      "role": "host",
+      "ip": "10.1.4.118",
+      "mac": "02:9e:53:d3:db:6b",
+      "vlan": 104,
+      "subnet": "10.1.4.0/24",
+      "gateway": "10.1.4.1",
+      "block": "C",
+      "lab": "clab4",
+      "status": "up"
+    },
+    {
+      "id": "c5pc1",
+      "name": "c5pc1",
+      "role": "host",
+      "ip": "10.1.5.129",
+      "mac": "02:05:4c:db:d1:ce",
+      "vlan": 105,
+      "subnet": "10.1.5.0/24",
+      "gateway": "10.1.5.1",
+      "block": "C",
+      "lab": "clab5",
+      "status": "up"
+    },
+    {
+      "id": "c5pc2",
+      "name": "c5pc2",
+      "role": "host",
+      "ip": "10.1.5.120",
+      "mac": "02:f8:17:86:16:38",
+      "vlan": 105,
+      "subnet": "10.1.5.0/24",
+      "gateway": "10.1.5.1",
+      "block": "C",
+      "lab": "clab5",
+      "status": "up"
+    },
+    {
+      "id": "s1pc1",
+      "name": "s1pc1",
+      "role": "host",
+      "ip": "10.2.1.194",
+      "mac": "02:53:c7:7b:6c:41",
+      "vlan": 201,
+      "subnet": "10.2.1.0/24",
+      "gateway": "10.2.1.1",
+      "block": "S",
+      "lab": "slab1",
+      "status": "up"
+    },
+    {
+      "id": "s1pc2",
+      "name": "s1pc2",
+      "role": "host",
+      "ip": "10.2.1.29",
+      "mac": "02:3b:3a:a8:e8:11",
+      "vlan": 201,
+      "subnet": "10.2.1.0/24",
+      "gateway": "10.2.1.1",
+      "block": "S",
+      "lab": "slab1",
+      "status": "up"
+    },
+    {
+      "id": "s2pc1",
+      "name": "s2pc1",
+      "role": "host",
+      "ip": "10.2.2.216",
+      "mac": "02:2c:66:e7:bd:5e",
+      "vlan": 202,
+      "subnet": "10.2.2.0/24",
+      "gateway": "10.2.2.1",
+      "block": "S",
+      "lab": "slab2",
+      "status": "up"
+    },
+    {
+      "id": "s2pc2",
+      "name": "s2pc2",
+      "role": "host",
+      "ip": "10.2.2.92",
+      "mac": "02:01:7c:85:03:c3",
+      "vlan": 202,
+      "subnet": "10.2.2.0/24",
+      "gateway": "10.2.2.1",
+      "block": "S",
+      "lab": "slab2",
+      "status": "up"
+    },
+    {
+      "id": "s3pc1",
+      "name": "s3pc1",
+      "role": "host",
+      "ip": "10.2.3.61",
+      "mac": "02:76:c6:a3:32:07",
+      "vlan": 203,
+      "subnet": "10.2.3.0/24",
+      "gateway": "10.2.3.1",
+      "block": "S",
+      "lab": "slab3",
+      "status": "up"
+    },
+    {
+      "id": "s3pc2",
+      "name": "s3pc2",
+      "role": "host",
+      "ip": "10.2.3.139",
+      "mac": "02:62:f5:63:ef:48",
+      "vlan": 203,
+      "subnet": "10.2.3.0/24",
+      "gateway": "10.2.3.1",
+      "block": "S",
+      "lab": "slab3",
+      "status": "up"
+    },
+    {
+      "id": "s4pc1",
+      "name": "s4pc1",
+      "role": "host",
+      "ip": "10.2.4.229",
+      "mac": "02:b9:4b:72:0f:27",
+      "vlan": 204,
+      "subnet": "10.2.4.0/24",
+      "gateway": "10.2.4.1",
+      "block": "S",
+      "lab": "slab4",
+      "status": "up"
+    },
+    {
+      "id": "s4pc2",
+      "name": "s4pc2",
+      "role": "host",
+      "ip": "10.2.4.125",
+      "mac": "02:b0:68:96:f1:d6",
+      "vlan": 204,
+      "subnet": "10.2.4.0/24",
+      "gateway": "10.2.4.1",
+      "block": "S",
+      "lab": "slab4",
+      "status": "up"
+    },
+    {
+      "id": "s5pc1",
+      "name": "s5pc1",
+      "role": "host",
+      "ip": "10.2.5.114",
+      "mac": "02:82:91:5d:af:2f",
+      "vlan": 205,
+      "subnet": "10.2.5.0/24",
+      "gateway": "10.2.5.1",
+      "block": "S",
+      "lab": "slab5",
+      "status": "up"
+    },
+    {
+      "id": "s5pc2",
+      "name": "s5pc2",
+      "role": "host",
+      "ip": "10.2.5.43",
+      "mac": "02:42:33:88:7f:80",
+      "vlan": 205,
+      "subnet": "10.2.5.0/24",
+      "gateway": "10.2.5.1",
+      "block": "S",
+      "lab": "slab5",
+      "status": "up"
+    },
+    {
+      "id": "s6pc1",
+      "name": "s6pc1",
+      "role": "host",
+      "ip": "10.2.6.248",
+      "mac": "02:36:bd:ce:06:c8",
+      "vlan": 206,
+      "subnet": "10.2.6.0/24",
+      "gateway": "10.2.6.1",
+      "block": "S",
+      "lab": "slab6",
+      "status": "up"
+    },
+    {
+      "id": "s6pc2",
+      "name": "s6pc2",
+      "role": "host",
+      "ip": "10.2.6.245",
+      "mac": "02:23:d3:09:5f:0d",
+      "vlan": 206,
+      "subnet": "10.2.6.0/24",
+      "gateway": "10.2.6.1",
+      "block": "S",
+      "lab": "slab6",
+      "status": "up"
+    },
+    {
+      "id": "s7pc1",
+      "name": "s7pc1",
+      "role": "host",
+      "ip": "10.2.7.193",
+      "mac": "02:4a:4a:65:5a:5f",
+      "vlan": 207,
+      "subnet": "10.2.7.0/24",
+      "gateway": "10.2.7.1",
+      "block": "S",
+      "lab": "slab7",
+      "status": "up"
+    },
+    {
+      "id": "s7pc2",
+      "name": "s7pc2",
+      "role": "host",
+      "ip": "10.2.7.136",
+      "mac": "02:08:78:02:ec:9c",
+      "vlan": 207,
+      "subnet": "10.2.7.0/24",
+      "gateway": "10.2.7.1",
+      "block": "S",
+      "lab": "slab7",
+      "status": "up"
+    },
+    {
+      "id": "newPc",
+      "name": "newPc",
+      "role": "host",
+      "ip": "10.2.7.163",
+      "mac": "02:fa:91:88:a8:0e",
+      "vlan": 207,
+      "subnet": "10.2.7.0/24",
+      "gateway": "10.2.7.1",
+      "block": "S",
+      "lab": "slab7",
+      "status": "up"
+    }
+  ],
+  "links": [
+    {
+      "id": "server-eth0--core-eth1",
+      "source": "server",
+      "target": "core",
+      "source_interface": "server-eth0",
+      "target_interface": "core-eth1",
+      "switch_ports": [
+        "core-eth1"
+      ],
+      "status": "up",
+      "vlan": null,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 8136,
+      "tx_bytes": 283542,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "core-eth2--gw-eth0",
+      "source": "core",
+      "target": "gw",
+      "source_interface": "core-eth2",
+      "target_interface": "gw-eth0",
+      "switch_ports": [
+        "core-eth2"
+      ],
+      "status": "up",
+      "vlan": null,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 170704,
+      "tx_bytes": 483859,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "core-eth3--cdist-eth1",
+      "source": "core",
+      "target": "cdist",
+      "source_interface": "core-eth3",
+      "target_interface": "cdist-eth1",
+      "switch_ports": [
+        "core-eth3",
+        "cdist-eth1"
+      ],
+      "status": "up",
+      "vlan": null,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 558985,
+      "tx_bytes": 332929,
+      "rx_dropped": 3530,
+      "tx_dropped": 0
+    },
+    {
+      "id": "cdist-eth2--clab1-eth1",
+      "source": "cdist",
+      "target": "clab1",
+      "source_interface": "cdist-eth2",
+      "target_interface": "clab1-eth1",
+      "switch_ports": [
+        "cdist-eth2",
+        "clab1-eth1"
+      ],
+      "status": "down",
+      "vlan": 101,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 217030,
+      "tx_bytes": 239635,
+      "rx_dropped": 0,
+      "tx_dropped": 2
+    },
+    {
+      "id": "c1pc1-eth0--clab1-eth2",
+      "source": "c1pc1",
+      "target": "clab1",
+      "source_interface": "c1pc1-eth0",
+      "target_interface": "clab1-eth2",
+      "switch_ports": [
+        "clab1-eth2"
+      ],
+      "status": "down",
+      "vlan": 101,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 9126,
+      "tx_bytes": 237561,
+      "rx_dropped": 0,
+      "tx_dropped": 2
+    },
+    {
+      "id": "c1pc2-eth0--clab1-eth3",
+      "source": "c1pc2",
+      "target": "clab1",
+      "source_interface": "c1pc2-eth0",
+      "target_interface": "clab1-eth3",
+      "switch_ports": [
+        "clab1-eth3"
+      ],
+      "status": "down",
+      "vlan": 101,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 8994,
+      "tx_bytes": 237445,
+      "rx_dropped": 0,
+      "tx_dropped": 2
+    },
+    {
+      "id": "cdist-eth3--clab2-eth1",
+      "source": "cdist",
+      "target": "clab2",
+      "source_interface": "cdist-eth3",
+      "target_interface": "clab2-eth1",
+      "switch_ports": [
+        "cdist-eth3",
+        "clab2-eth1"
+      ],
+      "status": "up",
+      "vlan": 102,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 479812,
+      "tx_bytes": 502795,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c2pc1-eth0--clab2-eth2",
+      "source": "c2pc1",
+      "target": "clab2",
+      "source_interface": "c2pc1-eth0",
+      "target_interface": "clab2-eth2",
+      "switch_ports": [
+        "clab2-eth2"
+      ],
+      "status": "up",
+      "vlan": 102,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 9330,
+      "tx_bytes": 501518,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c2pc2-eth0--clab2-eth3",
+      "source": "c2pc2",
+      "target": "clab2",
+      "source_interface": "c2pc2-eth0",
+      "target_interface": "clab2-eth3",
+      "switch_ports": [
+        "clab2-eth3"
+      ],
+      "status": "up",
+      "vlan": 102,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 9288,
+      "tx_bytes": 501370,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "cdist-eth4--clab3-eth1",
+      "source": "cdist",
+      "target": "clab3",
+      "source_interface": "cdist-eth4",
+      "target_interface": "clab3-eth1",
+      "switch_ports": [
+        "cdist-eth4",
+        "clab3-eth1"
+      ],
+      "status": "up",
+      "vlan": 103,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 474567,
+      "tx_bytes": 499670,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c3pc1-eth0--clab3-eth2",
+      "source": "c3pc1",
+      "target": "clab3",
+      "source_interface": "c3pc1-eth0",
+      "target_interface": "clab3-eth2",
+      "switch_ports": [
+        "clab3-eth2"
+      ],
+      "status": "up",
+      "vlan": 103,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 5114,
+      "tx_bytes": 505174,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c3pc2-eth0--clab3-eth3",
+      "source": "c3pc2",
+      "target": "clab3",
+      "source_interface": "c3pc2-eth0",
+      "target_interface": "clab3-eth3",
+      "switch_ports": [
+        "clab3-eth3"
+      ],
+      "status": "up",
+      "vlan": 103,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 5114,
+      "tx_bytes": 504994,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "cdist-eth5--clab4-eth1",
+      "source": "cdist",
+      "target": "clab4",
+      "source_interface": "cdist-eth5",
+      "target_interface": "clab4-eth1",
+      "switch_ports": [
+        "cdist-eth5",
+        "clab4-eth1"
+      ],
+      "status": "up",
+      "vlan": 104,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 479039,
+      "tx_bytes": 500419,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c4pc1-eth0--clab4-eth2",
+      "source": "c4pc1",
+      "target": "clab4",
+      "source_interface": "c4pc1-eth0",
+      "target_interface": "clab4-eth2",
+      "switch_ports": [
+        "clab4-eth2"
+      ],
+      "status": "up",
+      "vlan": 104,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8744,
+      "tx_bytes": 498309,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c4pc2-eth0--clab4-eth3",
+      "source": "c4pc2",
+      "target": "clab4",
+      "source_interface": "c4pc2-eth0",
+      "target_interface": "clab4-eth3",
+      "switch_ports": [
+        "clab4-eth3"
+      ],
+      "status": "up",
+      "vlan": 104,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8904,
+      "tx_bytes": 498251,
+      "rx_dropped": 0,
+      "tx_dropped": 1
+    },
+    {
+      "id": "cdist-eth6--clab5-eth1",
+      "source": "cdist",
+      "target": "clab5",
+      "source_interface": "cdist-eth6",
+      "target_interface": "clab5-eth1",
+      "switch_ports": [
+        "cdist-eth6",
+        "clab5-eth1"
+      ],
+      "status": "up",
+      "vlan": 105,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 479059,
+      "tx_bytes": 499105,
+      "rx_dropped": 0,
+      "tx_dropped": 10
+    },
+    {
+      "id": "c5pc1-eth0--clab5-eth2",
+      "source": "c5pc1",
+      "target": "clab5",
+      "source_interface": "c5pc1-eth0",
+      "target_interface": "clab5-eth2",
+      "switch_ports": [
+        "clab5-eth2"
+      ],
+      "status": "up",
+      "vlan": 105,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8988,
+      "tx_bytes": 496556,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "c5pc2-eth0--clab5-eth3",
+      "source": "c5pc2",
+      "target": "clab5",
+      "source_interface": "c5pc2-eth0",
+      "target_interface": "clab5-eth3",
+      "switch_ports": [
+        "clab5-eth3"
+      ],
+      "status": "up",
+      "vlan": 105,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8744,
+      "tx_bytes": 496132,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "core-eth4--sdist-eth1",
+      "source": "core",
+      "target": "sdist",
+      "source_interface": "core-eth4",
+      "target_interface": "sdist-eth1",
+      "switch_ports": [
+        "core-eth4",
+        "sdist-eth1"
+      ],
+      "status": "up",
+      "vlan": null,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 601077,
+      "tx_bytes": 355834,
+      "rx_dropped": 3530,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth2--slab1-eth1",
+      "source": "sdist",
+      "target": "slab1",
+      "source_interface": "sdist-eth2",
+      "target_interface": "slab1-eth1",
+      "switch_ports": [
+        "sdist-eth2",
+        "slab1-eth1"
+      ],
+      "status": "up",
+      "vlan": 201,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 470857,
+      "tx_bytes": 494224,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s1pc1-eth0--slab1-eth2",
+      "source": "s1pc1",
+      "target": "slab1",
+      "source_interface": "s1pc1-eth0",
+      "target_interface": "slab1-eth2",
+      "switch_ports": [
+        "slab1-eth2"
+      ],
+      "status": "up",
+      "vlan": 201,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 4654,
+      "tx_bytes": 500216,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s1pc2-eth0--slab1-eth3",
+      "source": "s1pc2",
+      "target": "slab1",
+      "source_interface": "s1pc2-eth0",
+      "target_interface": "slab1-eth3",
+      "switch_ports": [
+        "slab1-eth3"
+      ],
+      "status": "up",
+      "vlan": 201,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 4584,
+      "tx_bytes": 501082,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth3--slab2-eth1",
+      "source": "sdist",
+      "target": "slab2",
+      "source_interface": "sdist-eth3",
+      "target_interface": "slab2-eth1",
+      "switch_ports": [
+        "sdist-eth3",
+        "slab2-eth1"
+      ],
+      "status": "up",
+      "vlan": 202,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 478897,
+      "tx_bytes": 499200,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s2pc1-eth0--slab2-eth2",
+      "source": "s2pc1",
+      "target": "slab2",
+      "source_interface": "s2pc1-eth0",
+      "target_interface": "slab2-eth2",
+      "switch_ports": [
+        "slab2-eth2"
+      ],
+      "status": "up",
+      "vlan": 202,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 8618,
+      "tx_bytes": 496707,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s2pc2-eth0--slab2-eth3",
+      "source": "s2pc2",
+      "target": "slab2",
+      "source_interface": "s2pc2-eth0",
+      "target_interface": "slab2-eth3",
+      "switch_ports": [
+        "slab2-eth3"
+      ],
+      "status": "up",
+      "vlan": 202,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 8828,
+      "tx_bytes": 496893,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth4--slab3-eth1",
+      "source": "sdist",
+      "target": "slab3",
+      "source_interface": "sdist-eth4",
+      "target_interface": "slab3-eth1",
+      "switch_ports": [
+        "sdist-eth4",
+        "slab3-eth1"
+      ],
+      "status": "up",
+      "vlan": 203,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 479005,
+      "tx_bytes": 499330,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s3pc1-eth0--slab3-eth2",
+      "source": "s3pc1",
+      "target": "slab3",
+      "source_interface": "s3pc1-eth0",
+      "target_interface": "slab3-eth2",
+      "switch_ports": [
+        "slab3-eth2"
+      ],
+      "status": "up",
+      "vlan": 203,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8744,
+      "tx_bytes": 497382,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s3pc2-eth0--slab3-eth3",
+      "source": "s3pc2",
+      "target": "slab3",
+      "source_interface": "s3pc2-eth0",
+      "target_interface": "slab3-eth3",
+      "switch_ports": [
+        "slab3-eth3"
+      ],
+      "status": "up",
+      "vlan": 203,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8786,
+      "tx_bytes": 497592,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth5--slab4-eth1",
+      "source": "sdist",
+      "target": "slab4",
+      "source_interface": "sdist-eth5",
+      "target_interface": "slab4-eth1",
+      "switch_ports": [
+        "sdist-eth5",
+        "slab4-eth1"
+      ],
+      "status": "up",
+      "vlan": 204,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 478879,
+      "tx_bytes": 499134,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s4pc1-eth0--slab4-eth2",
+      "source": "s4pc1",
+      "target": "slab4",
+      "source_interface": "s4pc1-eth0",
+      "target_interface": "slab4-eth2",
+      "switch_ports": [
+        "slab4-eth2"
+      ],
+      "status": "up",
+      "vlan": 204,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8702,
+      "tx_bytes": 495237,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s4pc2-eth0--slab4-eth3",
+      "source": "s4pc2",
+      "target": "slab4",
+      "source_interface": "s4pc2-eth0",
+      "target_interface": "slab4-eth3",
+      "switch_ports": [
+        "slab4-eth3"
+      ],
+      "status": "up",
+      "vlan": 204,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8612,
+      "tx_bytes": 495167,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth6--slab5-eth1",
+      "source": "sdist",
+      "target": "slab5",
+      "source_interface": "sdist-eth6",
+      "target_interface": "slab5-eth1",
+      "switch_ports": [
+        "sdist-eth6",
+        "slab5-eth1"
+      ],
+      "status": "up",
+      "vlan": 205,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 479083,
+      "tx_bytes": 499830,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s5pc1-eth0--slab5-eth2",
+      "source": "s5pc1",
+      "target": "slab5",
+      "source_interface": "s5pc1-eth0",
+      "target_interface": "slab5-eth2",
+      "switch_ports": [
+        "slab5-eth2"
+      ],
+      "status": "up",
+      "vlan": 205,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8610,
+      "tx_bytes": 495001,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s5pc2-eth0--slab5-eth3",
+      "source": "s5pc2",
+      "target": "slab5",
+      "source_interface": "s5pc2-eth0",
+      "target_interface": "slab5-eth3",
+      "switch_ports": [
+        "slab5-eth3"
+      ],
+      "status": "up",
+      "vlan": 205,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8780,
+      "tx_bytes": 495085,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth7--slab6-eth1",
+      "source": "sdist",
+      "target": "slab6",
+      "source_interface": "sdist-eth7",
+      "target_interface": "slab6-eth1",
+      "switch_ports": [
+        "sdist-eth7",
+        "slab6-eth1"
+      ],
+      "status": "up",
+      "vlan": 206,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 478871,
+      "tx_bytes": 499971,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s6pc1-eth0--slab6-eth2",
+      "source": "s6pc1",
+      "target": "slab6",
+      "source_interface": "s6pc1-eth0",
+      "target_interface": "slab6-eth2",
+      "switch_ports": [
+        "slab6-eth2"
+      ],
+      "status": "up",
+      "vlan": 206,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8568,
+      "tx_bytes": 494207,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s6pc2-eth0--slab6-eth3",
+      "source": "s6pc2",
+      "target": "slab6",
+      "source_interface": "s6pc2-eth0",
+      "target_interface": "slab6-eth3",
+      "switch_ports": [
+        "slab6-eth3"
+      ],
+      "status": "up",
+      "vlan": 206,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8700,
+      "tx_bytes": 494163,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "sdist-eth8--slab7-eth1",
+      "source": "sdist",
+      "target": "slab7",
+      "source_interface": "sdist-eth8",
+      "target_interface": "slab7-eth1",
+      "switch_ports": [
+        "sdist-eth8",
+        "slab7-eth1"
+      ],
+      "status": "up",
+      "vlan": 207,
+      "trunks": [],
+      "rate_bps": 474,
+      "rx_bytes": 482787,
+      "tx_bytes": 503819,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s7pc1-eth0--slab7-eth2",
+      "source": "s7pc1",
+      "target": "slab7",
+      "source_interface": "s7pc1-eth0",
+      "target_interface": "slab7-eth2",
+      "switch_ports": [
+        "slab7-eth2"
+      ],
+      "status": "up",
+      "vlan": 207,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8792,
+      "tx_bytes": 497308,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "s7pc2-eth0--slab7-eth3",
+      "source": "s7pc2",
+      "target": "slab7",
+      "source_interface": "s7pc2-eth0",
+      "target_interface": "slab7-eth3",
+      "switch_ports": [
+        "slab7-eth3"
+      ],
+      "status": "up",
+      "vlan": 207,
+      "trunks": [],
+      "rate_bps": 237,
+      "rx_bytes": 8708,
+      "tx_bytes": 497224,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    },
+    {
+      "id": "newPc-eth0--slab7-eth4",
+      "source": "newPc",
+      "target": "slab7",
+      "source_interface": "newPc-eth0",
+      "target_interface": "slab7-eth4",
+      "switch_ports": [
+        "slab7-eth4"
+      ],
+      "status": "up",
+      "vlan": 207,
+      "trunks": [],
+      "rate_bps": 0,
+      "rx_bytes": 4890,
+      "tx_bytes": 464902,
+      "rx_dropped": 0,
+      "tx_dropped": 0
+    }
+  ],
+  "segments": [
+    {
+      "name": "clab1",
+      "parent": "cdist",
+      "vlan": 101,
+      "subnet": "10.1.1.0/24",
+      "gateway": "10.1.1.1",
+      "pool_start": "10.1.1.10",
+      "pool_end": "10.1.1.250",
+      "hosts": [
+        "c1pc1",
+        "c1pc2"
+      ],
+      "lab_name": "Artifical Intelligence Lab",
+      "block": "C"
+    },
+    {
+      "name": "clab2",
+      "parent": "cdist",
+      "vlan": 102,
+      "subnet": "10.1.2.0/24",
+      "gateway": "10.1.2.1",
+      "pool_start": "10.1.2.10",
+      "pool_end": "10.1.2.250",
+      "hosts": [
+        "c2pc1",
+        "c2pc2"
+      ],
+      "lab_name": "clab2",
+      "block": "C"
+    },
+    {
+      "name": "clab3",
+      "parent": "cdist",
+      "vlan": 103,
+      "subnet": "10.1.3.0/24",
+      "gateway": "10.1.3.1",
+      "pool_start": "10.1.3.10",
+      "pool_end": "10.1.3.250",
+      "hosts": [
+        "c3pc1",
+        "c3pc2"
+      ],
+      "lab_name": "clab3",
+      "block": "C"
+    },
+    {
+      "name": "clab4",
+      "parent": "cdist",
+      "vlan": 104,
+      "subnet": "10.1.4.0/24",
+      "gateway": "10.1.4.1",
+      "pool_start": "10.1.4.10",
+      "pool_end": "10.1.4.250",
+      "hosts": [
+        "c4pc1",
+        "c4pc2"
+      ],
+      "lab_name": "clab4",
+      "block": "C"
+    },
+    {
+      "name": "clab5",
+      "parent": "cdist",
+      "vlan": 105,
+      "subnet": "10.1.5.0/24",
+      "gateway": "10.1.5.1",
+      "pool_start": "10.1.5.10",
+      "pool_end": "10.1.5.250",
+      "hosts": [
+        "c5pc1",
+        "c5pc2"
+      ],
+      "lab_name": "clab5",
+      "block": "C"
+    },
+    {
+      "name": "slab1",
+      "parent": "sdist",
+      "vlan": 201,
+      "subnet": "10.2.1.0/24",
+      "gateway": "10.2.1.1",
+      "pool_start": "10.2.1.10",
+      "pool_end": "10.2.1.250",
+      "hosts": [
+        "s1pc1",
+        "s1pc2"
+      ],
+      "lab_name": "slab1",
+      "block": "S"
+    },
+    {
+      "name": "slab2",
+      "parent": "sdist",
+      "vlan": 202,
+      "subnet": "10.2.2.0/24",
+      "gateway": "10.2.2.1",
+      "pool_start": "10.2.2.10",
+      "pool_end": "10.2.2.250",
+      "hosts": [
+        "s2pc1",
+        "s2pc2"
+      ],
+      "lab_name": "slab2",
+      "block": "S"
+    },
+    {
+      "name": "slab3",
+      "parent": "sdist",
+      "vlan": 203,
+      "subnet": "10.2.3.0/24",
+      "gateway": "10.2.3.1",
+      "pool_start": "10.2.3.10",
+      "pool_end": "10.2.3.250",
+      "hosts": [
+        "s3pc1",
+        "s3pc2"
+      ],
+      "lab_name": "slab3",
+      "block": "S"
+    },
+    {
+      "name": "slab4",
+      "parent": "sdist",
+      "vlan": 204,
+      "subnet": "10.2.4.0/24",
+      "gateway": "10.2.4.1",
+      "pool_start": "10.2.4.10",
+      "pool_end": "10.2.4.250",
+      "hosts": [
+        "s4pc1",
+        "s4pc2"
+      ],
+      "lab_name": "slab4",
+      "block": "S"
+    },
+    {
+      "name": "slab5",
+      "parent": "sdist",
+      "vlan": 205,
+      "subnet": "10.2.5.0/24",
+      "gateway": "10.2.5.1",
+      "pool_start": "10.2.5.10",
+      "pool_end": "10.2.5.250",
+      "hosts": [
+        "s5pc1",
+        "s5pc2"
+      ],
+      "lab_name": "slab5",
+      "block": "S"
+    },
+    {
+      "name": "slab6",
+      "parent": "sdist",
+      "vlan": 206,
+      "subnet": "10.2.6.0/24",
+      "gateway": "10.2.6.1",
+      "pool_start": "10.2.6.10",
+      "pool_end": "10.2.6.250",
+      "hosts": [
+        "s6pc1",
+        "s6pc2"
+      ],
+      "lab_name": "slab6",
+      "block": "S"
+    },
+    {
+      "name": "slab7",
+      "parent": "sdist",
+      "vlan": 207,
+      "subnet": "10.2.7.0/24",
+      "gateway": "10.2.7.1",
+      "pool_start": "10.2.7.10",
+      "pool_end": "10.2.7.250",
+      "hosts": [
+        "s7pc1",
+        "s7pc2",
+        "newPc"
+      ],
+      "lab_name": "slab7",
+      "block": "S"
+    },
+    {
+      "name": "servers",
+      "lab_name": "Server Network",
+      "vlan": 300,
+      "subnet": "10.3.0.0/24",
+      "gateway": "10.3.0.1",
+      "hosts": [
+        "server"
+      ]
+    }
+  ],
+  "running": true,
+  "timestamp": 1796582762.59595,
+  "services": {
+    "internet": false,
+    "telemetry": false,
+    "traffic": false,
+    "anomaly": "switch"
+  }
+}

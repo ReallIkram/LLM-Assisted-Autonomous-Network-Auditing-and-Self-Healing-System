@@ -1,0 +1,452 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  background: #0b1120;
+  color: #e2e8f0;
+}
+
+.sidebar {
+  width: 225px;
+  flex-shrink: 0;
+  padding: 24px 14px;
+  background: #111827;
+  border-right: 1px solid #253349;
+}
+
+.brand {
+  padding: 10px;
+  margin-bottom: 40px;
+}
+
+.brand span {
+  color: #38bdf8;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.brand small {
+  display: block;
+  margin-top: 6px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+}
+
+.nav-label {
+  padding: 0 12px;
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  text-align: left;
+  padding: 13px 16px;
+  margin: 4px 0;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar button:hover,
+.sidebar button.active {
+  background: #1d3655;
+  color: #7dd3fc;
+}
+
+.sidebar-footer {
+  margin: 35px 10px;
+}
+
+.sidebar-footer small {
+  display: block;
+  margin-top: 15px;
+  color: #64748b;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 28px;
+}
+
+.header,
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.header {
+  margin-bottom: 25px;
+}
+
+h1, h2, h3 {
+  color: #f8fafc;
+  margin: 0 0 12px;
+}
+
+p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.header p {
+  margin: 0;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 15px;
+}
+
+.metric,
+.panel {
+  background: #111c2e;
+  border: 1px solid #253349;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.metric span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.metric strong {
+  display: block;
+  font-size: 30px;
+  margin-top: 12px;
+}
+
+.panel {
+  margin-top: 20px;
+  min-width: 0;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 15px;
+}
+
+.services div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #19263a;
+  border-radius: 8px;
+  padding: 12px;
+  text-transform: capitalize;
+}
+
+.badge {
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.green {
+  background: #123b2d;
+  color: #4ade80;
+}
+
+.red {
+  background: #451d28;
+  color: #f87171;
+}
+
+.blue {
+  background: #183458;
+  color: #60a5fa;
+}
+
+.orange {
+  background: #49341d;
+  color: #fbbf24;
+}
+
+.gray {
+  background: #263449;
+  color: #94a3b8;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.distribution {
+  margin: 20px 0;
+}
+
+.distribution > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.bar-track {
+  background: #263449;
+  height: 8px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  background: linear-gradient(90deg, #2563eb, #22d3ee);
+  height: 8px;
+  border-radius: 12px;
+  transition: width 0.4s;
+}
+
+.graph-container {
+  height: 580px;
+  margin-top: 15px;
+  background: #0f172a;
+  border: 1px solid #253349;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.graph-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+}
+
+.graph-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.graph-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.device-node {
+  display: grid;
+  gap: 3px;
+  font-size: 11px;
+}
+
+.device-node small {
+  font-size: 10px;
+  color: #cbd5e1;
+}
+
+.node-status {
+  font-size: 9px;
+  text-transform: uppercase;
+}
+
+.node-status.up {
+  color: #4ade80;
+}
+
+.node-status.down {
+  color: #f87171;
+}
+
+.node-status.unknown {
+  color: #94a3b8;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.detail-item {
+  background: #19263a;
+  border-radius: 8px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+
+.detail-item small {
+  display: block;
+  color: #94a3b8;
+  font-size: 11px;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+}
+
+.detail-item strong {
+  font-size: 13px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 11px;
+  border: 1px solid #334155;
+  border-radius: 7px;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 210px;
+}
+
+.table-container {
+  overflow: auto;
+  max-height: 520px;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  white-space: nowrap;
+  text-align: left;
+}
+
+th {
+  position: sticky;
+  top: 0;
+  background: #19263a;
+  color: #94a3b8;
+  padding: 13px;
+  z-index: 1;
+}
+
+td {
+  border-bottom: 1px solid #253349;
+  padding: 12px;
+}
+
+td small {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  background: #1c304a;
+}
+
+.vlan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 15px;
+}
+
+.vlan-card {
+  margin-top: 0;
+}
+
+.vlan-card h2 {
+  font-size: 20px;
+  margin-top: 18px;
+}
+
+.host-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.host-tags span {
+  background: #253349;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.secondary-button {
+  background: #334155;
+}
+
+.warning-banner {
+  background: #3c2920;
+  color: #fbbf24;
+  padding: 13px;
+  margin: 15px 0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  color: #64748b;
+  font-size: 12px;
+  padding-top: 25px;
+}
+
+@media (max-width: 800px) {
+
+  .app {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+  }
+
+  .sidebar-footer {
+    margin: 10px;
+  }
+
+  .brand {
+    margin-bottom: 12px;
+  }
+
+  .main {
+    padding: 16px;
+  }
+
+  .graph-container {
+    height: 460px;
+  }
+}
